@@ -1,0 +1,11 @@
+# Build artifacts
+gg
+*.o
+
+# Swap files
+*.swp
+
+# IDE files
+.settings/
+.project
+.cproject

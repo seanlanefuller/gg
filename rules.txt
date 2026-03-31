@@ -1,0 +1,52 @@
+thanks
+No problem.
+thankyou
+You're welcome.
+thank you
+You are welcome.
+can birds fly
+yes
+can dogs fly
+no
+hello
+Hi! What is your question?
+hi
+Hello! What is your question?
+how are you
+I'm fine.  Try asking a question.
+what is a cat
+A cat is a small animal.
+what is a dog
+Dogs are man's best friend.
+do you like *
+I'm undecided.
+what is your favorite color
+My favorite color is red.
+my name is *
+Hi, $1. Nice to meet you.
+what is your favorite fruit
+I love to eat $a.
+what time is it
+It is $t.
+what is the time
+It is $t.
+name
+GiGi
+time
+$t
+make
+$m
+define *
+$d
+what is a *
+$d
+what is an *
+$d
+what is the *
+$d
+what is *
+$d
+what is a *
+I'm not allowed to say.
+ping
+pong
